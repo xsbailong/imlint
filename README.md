@@ -1,3 +1,5 @@
+
+
 ##imlint
 ### Screenshot
 #### imlint init
@@ -36,6 +38,7 @@ imlint check test1 test2 检测test1, test2目录
 
 imlint hook 手动安装项目git钩子
 imlint hook -d 卸载项目git钩子
+imlint --help 查看帮助
 ```
 
 ### API
